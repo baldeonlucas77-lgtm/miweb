@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>mi página web</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>mi página web</h1>
+    <nav>
+      <ul>
+        <li><a href="#inicio" class="nav-link active">Inicio</a></li>
+        <li><a href="#nosotros" class="nav-link">Quienes Somos</a></li>
+        <li><a href="#consulta" class="nav-link">Consulta</a></li>
+        <li><a href="#contacto" class="nav-link">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="container">
+    <!-- INICIO -->
+    <section id="inicio" class="active">
+      <h2>Inicio</h2>
+      <div class="columnas">
+        <div class="card">
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python">
+          <h3>Python</h3>
+          <p>Lenguaje de programación versátil y potente. Ideal para desarrollo web, ciencia de datos, IA y automatización.</p>
+        </div>
+        <div class="card">
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" alt="MySQL">
+          <h3>MySQL</h3>
+          <p>Sistema de gestión de bases de datos relacional más popular del mundo. Rápido, confiable y fácil de usar.</p>
+        </div>
+        <div class="card">
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" alt="Java">
+          <h3>Java</h3>
+          <p>Lenguaje robusto orientado a objetos. "Escribe una vez, ejecuta en cualquier lugar". Base de Android y apps empresariales.</p>
+        </div>
+      </div>
+
+      <h2>Álbum de Tecnologías</h2>
+      <div class="slider">
+        <div class="slide active">
+          <img src="https://images.unsplash.com/photo-1526379095098-d400fd0bf935?w=1200" alt="Python Code">
+          <div class="slide-caption">Desarrollo con Python - Código limpio y eficiente</div>
+        </div>
+        <div class="slide">
+          <img src="https://images.unsplash.com/photo-1544383835-bda2bc66a55d?w=1200" alt="Database">
+          <div class="slide-caption">MySQL - Gestión de bases de datos relacionales</div>
+        </div>
+        <div class="slide">
+          <img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=1200" alt="Java Code">
+          <div class="slide-caption">Java - Desarrollo de aplicaciones multiplataforma</div>
+        </div>
+        <div class="slide">
+          <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=1200" alt="Coding">
+          <div class="slide-caption">Programación - Soluciones tecnológicas</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- QUIENES SOMOS -->
+    <section id="nosotros">
+      <h2>Quienes Somos</h2>
+      <p>Somos un equipo apasionado por la tecnología y el desarrollo de software, especializados en Python, MySQL y Java.</p>
+
+      <div class="nosotros-grid">
+        <div class="mision-vision">
+          <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?w=600" alt="Misión">
+          <h3>Misión</h3>
+          <p>Brindar soluciones tecnológicas innovadoras usando Python, MySQL y Java. Formamos desarrolladores competentes y ayudamos a empresas a digitalizar sus procesos con código de calidad.</p>
+        </div>
+        <div class="mision-vision">
+          <img src="https://images.unsplash.com/photo-1531973576160-7125cd663d86?w=600" alt="Visión">
+          <h3>Visión</h3>
+          <p>Ser referentes en Latinoamérica en formación y desarrollo de software. Buscamos crear una comunidad donde el conocimiento de programación sea accesible para todos.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONSULTA -->
+    <section id="consulta">
+      <h2>Formulario de Consulta</h2>
+      <form class="formulario" onsubmit="enviarForm(event)">
+        <div class="form-group">
+          <label for="nombre">Nombre Completo *</label>
+          <input type="text" id="nombre" name="nombre" required>
+        </div>
+
+        <div class="form-group">
+          <label for="email">Correo Electrónico *</label>
+          <input type="email" id="email" name="email" required>
+        </div>
+
+        <div class="form-group">
+          <label for="telefono">Teléfono</label>
+          <input type="tel" id="telefono" name="telefono">
+        </div>
+
+        <div class="form-group">
+          <label for="tema">Tema de Interés *</label>
+          <select id="tema" name="tema" required>
+            <option value="">Selecciona una opción</option>
+            <option value="python">Curso de Python</option>
+            <option value="mysql">Curso de MySQL</option>
+            <option value="java">Curso de Java</option>
+            <option value="proyecto">Desarrollo de Proyecto</option>
+            <option value="otro">Otro</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="mensaje">Mensaje *</label>
+          <textarea id="mensaje" name="mensaje" placeholder="Cuéntanos en qué podemos ayudarte..." required></textarea>
+        </div>
+
+        <button type="submit">Enviar Consulta</button>
+      </form>
+    </section>
+
+    <!-- CONTACTO -->
+    <section id="contacto">
+      <h2>Contacto</h2>
+      <p style="text-align: center; margin-bottom: 10px;">Síguenos en nuestras redes sociales y mantente al día</p>
+
+      <div class="redes">
+        <a href="#" class="red-social">
+          <span>📘</span> Facebook
+        </a>
+        <a href="#" class="red-social">
+          <span>📷</span> Instagram
+        </a>
+        <a href="#" class="red-social">
+          <span>💼</span> LinkedIn
+        </a>
+        <a href="#" class="red-social">
+          <span>🐦</span> Twitter / X
+        </a>
+        <a href="#" class="red-social">
+          <span>▶️</span> YouTube
+        </a>
+        <a href="#" class="red-social">
+          <span>💻</span> GitHub
+        </a>
+      </div>
+
+      <div class="info-contacto">
+        <div class="info-item">
+          <h4>📍 Dirección</h4>
+          <p>Av. Tecnología 123<br>Lima, Perú</p>
+        </div>
+        <div class="info-item">
+          <h4>📧 Email</h4>
+          <p>info@mipaginaweb.com<br>soporte@mipaginaweb.com</p>
+        </div>
+        <div class="info-item">
+          <h4>📞 Teléfono</h4>
+          <p>+51 999 888 777<br>Lun - Vie: 9am - 6pm</p>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <script>
+    // Navegación entre secciones
+    const navLinks = document.querySelectorAll('.nav-link');
+    const sections = document.querySelectorAll('section');
+
+    navLinks.forEach(link => {
+      link.addEventListener('click', (e) => {
+        e.preventDefault();
+        const targetId = link.getAttribute('href').substring(1);
+
+        navLinks.forEach(l => l.classList.remove('active'));
+        link.classList.add('active');
+
+        sections.forEach(s => s.classList.remove('active'));
+        document.getElementById(targetId).classList.add('active');
+      });
+    });
+
+    // Slider automático cada 5 segundos
+    let currentSlide = 0;
+    const slides = document.querySelectorAll('.slide');
+
+    function showSlide(index) {
+      slides.forEach(slide => slide.classList.remove('active'));
+      slides[index].classList.add('active');
+    }
+
+    function nextSlide() {
+      currentSlide = (currentSlide + 1) % slides.length;
+      showSlide(currentSlide);
+    }
+
+    setInterval(nextSlide, 5000);
+
+    // Formulario
+    function enviarForm(e) {
+      e.preventDefault();
+      alert('¡Gracias por tu consulta! Te responderemos pronto.');
+      e.target.reset();
+    }
+  </script>
+</body>
+</html>
